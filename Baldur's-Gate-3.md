@@ -18,9 +18,8 @@ Responsible for the deaths of both Jaheria (indirectly, at Moonrise, accepted wi
 
 Still roaming Avernus with Karlach to this day. Became a chain-smoker of those fine cigars Karlach carries around (K has an endless supply, smoking is mandatory in Avernus and provided as a complimentary supply regardless of standing).
 
-### Xar Kriacnor
+### Xar Kriacnor [In Progress]
 
-**Status:** In Progress
 **Playtime:** ~256 hours
 
 The Dark Urge, Lolth-Sworn Drow, Sorcerer (and, temporarily also a Level 2 Paladin multiclass because he was so inspired by Minthara).
