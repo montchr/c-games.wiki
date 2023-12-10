@@ -10,7 +10,7 @@ I always tend to gravitate towards a boring True Neutral -- even with Xar, who s
 
 Half-elf, Bard (College of Swords)
 
-Taere changed their name from Taer after falling madly in love with Karlach. The "e" stands for "Excellent!"
+Taere changed their name from Taer after falling madly in love with Karlach. The "e" stands for "Excellent!" They also felt that their parents named them Taer out of laziness, as it's short and is not far off from "Tav", which is everyone's default name before their parents (me and Larian) give them a real name. Clearly, they inherited the "name-lazy" trait from their parents -- adding another "e" on the end isn't much of a name change. Fortunately there's no real overarching legal system in Faerun so name changes are cheap.
 
 Definitely a bit of a trickster. Although they downplay it, Taere is also kind of a killer. Not a Dark Urge, and they don't even really _like_ killing, but it just kinda... happens. Oops! There goes another...
 
