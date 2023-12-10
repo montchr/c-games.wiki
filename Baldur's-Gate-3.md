@@ -24,6 +24,10 @@ He was in a brief relationship with Lae'zel. She was head over heels for him. He
 
 Minthara thinks he raided the grove with her, but that's only because of a weird bug haunting my playthrough. In reality, he chickened out after telling her where to find the grove, fleeing into the Underdark and getting high on a bunch of mycellia. Headcanon says Minthara is misremembering events because of her brainwashing, but Xar just goes along with it in order to impress her because he is, yes, a total asshole sociopath. But so is Minthara, in a different (more honest) way, and that's why he actually genuinely adores her. Adoration is an unfamilar feeling to Xar due to his... background. His relationship with Minthara is surprising to him especially because she is the first person he would try his hardest to keep safe from The Dark Urge. Also, she would probably kill him easily if he tried anything.
 
+Because of Xar's cowardice in bailing on Minthara after fleeing to the Underdark, he never spent that night with her... even though she remembers it vividly...
+
+It is definitely a weird and frustrating bug.
+
 Xar voluntarily leaned real hard into killing Isobel without hesitation. And somehow Jaheria never found out. He appreciates his companions for keeping things hush hush.
 
 And, actually, while he feels kinda lukewarm and a little distrustful of Jaheria, he has a lot of respect for her, especially after she confronted him that one night. He helped save Minsc from Minsc, and after Minsc joined up with the party, Xar became noticeably more lighthearted. He is fond of Boo. And Minsc.
