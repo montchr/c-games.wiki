@@ -1,5 +1,39 @@
 (work in progress, no this list is not exhaustive, in fact most of the things i would include here are not yet here, and if it's oddly limited that's only because i just started adding to it)
 
+## My Characters
+
+- TODO: A script/tool/something to compile character info from game and export as structured data which can then be converted to a Markdown table
+
+I always tend to gravitate towards a boring True Neutral -- even with Xar, who should be pretty evil  --
+
+### Xar Kriacnor
+
+The Dark Urge, Lolth-Sworn Drow, Sorcerer (and, temporarily also a Level 2 Paladin multiclass because he was so inspired by Minthara).
+
+Lived as a hermit in the Underdark for a while, but that must have been a while ago because he doesn't remember anything after that. He knows, at least, that he was a lot younger then.
+
+Definitely not Lolth-sworn anymore. He is kind of a social outcast and "nice guy" -- but "nice guy" in drow society basically means sociopath who is good at charming people.
+
+Think Hannibal Lector as portrayed by Mads Mikkelsen. TODO: side-by-side face comparison, there might actually be a resemblance
+
+Name is from combining first/last names from a list of drow names.
+
+Minthara thinks he raided the grove with her, but that's only because of a weird bug haunting my playthrough. In reality, he chickened out after telling her where to find the grove, fleeing into the Underdark and getting high on a bunch of mycellia. Headcanon says Minthara is misremembering events because of her brainwashing, but Xar just goes along with it in order to impress her because he is, yes, a total asshole sociopath. But so is Minthara, in a different (more honest) way, and that's why he actually genuinely adores her. Adoration is an unfamilar feeling to Xar due to his... background. His relationship with Minthara is surprising to him especially because she is the first person he would try his hardest to keep safe from The Dark Urge. Also, she would probably kill him easily if he tried anything.
+
+## Wyll Ravenguard
+
+Who the hell is this guy?
+
+## Lorne Lorgan
+
+Died twice in Honour Mode. Will probably be resurrected, if only for the combination of idiotic name and idiotic Oath of Devotion paladin.
+
+Dragonborn, Oath of Devotion.
+
+Might or might not be Durge, depends on his incarnation.
+
+Created mainly as a post-patch-5 test of Honor Mode and BG3MM (after switching from Vortex). But I also still want to try my hand at playing an Oath of Devotion Paladin without breaking oath, which, from my understanding, is kind of challenging.
+
 ## Favorite Mods
 
 TKTKTK
