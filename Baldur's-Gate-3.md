@@ -1,3 +1,9 @@
+## Favorite Mods
+
+TKTKTK
+
+Windows is barely usable and I cannot type or run scripts efficiently on this platform currently, so this will need to be compiled elsewhere. Probably something like using `jq` to process some combination of BG3MM manifests and NexusMods download info (apparently they have an API but I would not be surprised if it's garbage).
+
 ## Modder Resources
 
 I have never created a mod, but if I were to create a mod, I might want to use some of these resources discovered prior.
