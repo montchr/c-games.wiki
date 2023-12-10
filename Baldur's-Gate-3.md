@@ -24,6 +24,8 @@ Minthara thinks he raided the grove with her, but that's only because of a weird
 
 Xar voluntarily leaned real hard into killing Isobel without hesitation. And somehow Jaheria never found out. He appreciates his companions for keeping things hush hush.
 
+And, actually, while he feels kinda lukewarm and a little distrustful of Jaheria, he has a lot of respect for her, especially after she confronted him that one night. He helped save Minsc from Minsc, and after Minsc joined up with the party, Xar became noticeably more lighthearted. He is fond of Boo. And Minsc.
+
 Xar is kind of a space cadet sometimes. His favorite expression of amazement is "RHIZOMATIC!" which he only picked up, weirdly enough, after spending a lot of time in the Grotto.
 
 ## Wyll Ravenguard
