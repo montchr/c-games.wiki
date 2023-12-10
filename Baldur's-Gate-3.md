@@ -6,7 +6,7 @@
 
 I always tend to gravitate towards a boring True Neutral -- even with Xar, who should be pretty evil.
 
-### Taer / Taere
+### Taer / Taere [Complete, pre-Epilogue]
 
 Half-elf, Bard (College of Swords)
 
