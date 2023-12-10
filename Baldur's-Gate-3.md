@@ -48,9 +48,19 @@ And, actually, while he feels kinda lukewarm and a little distrustful of Jaheria
 
 Xar is kind of a space cadet sometimes. His favorite expression of amazement is "RHIZOMATIC!" which he only picked up, weirdly enough, after spending a lot of time in the Grotto.
 
-## Wyll Ravenguard [In Progress, Honour Mode]
+## Wyll Ravengard [In Progress, Honour Mode]
 
 Who the hell is this guy?
+
+Wyll understates the degree to which his immediate attraction to Karlach influenced his decision to spare her life. According to one of Duke Ravengard's journals found by Xar, Wyll has always been a bit of a ladies' man (from his own perspective, at least). Though Wyll's father sees it as pure folly -- Wyll has fallen literally head over heels for "beautiful women" since that time he dove into Grey Harbour after "a mermaid" and had to be rescued by his father. And so Karlach is Wyll's current mermaid. Also, in case it wasn't obvious, Wyll is smooth AF. He doesn't so much "flirt" as he does "slide".
+
+Wyll is not a fan of the gith, as they are well-known for their ruthless crimes against Faerunity. In Wyll's words: "the Defender of the People will not abide such monstrosities". He refused to help Lae'zel out of the cage to give her "a taste of her own githly medicine" -- "karma" for Lae'zel's outright misanthropic and uncaring attitude towards saving Shart on the nautiloid.
+
+As many human children are wont to... be... Wyll used to be pretty racist against goblins while growing up quite comfortably in human-centric Baldur's Gate under the wing of his father, but after joining a wild goblin drinking game on a dare from "friends" (read: less-fortunate kids who take advantage of Wyll's gullibility) on his coming-of-age birthday party (TODO: how old is this?) at the "Mermaid Bar" (as he has always called TKTKTKTK since he first saw it in a delirious half-drowned state after his father rescued him from Grey Harbour on a doubly-mermaid-filled day when he was a child) and drunkenly sleeping with a beguiling goblin huntress, has since turned his attention to hating on fiends instead.
+
+TODO: when did Wyll pact with Mizora? before or after his unforgettable-despite-wasted goblin one-night-stand?
+
+Due to a mixup at Waukeen's Rest, while Wyll and Karlach were trying to save others trapped inside the inn, Shadowheart totally blew off Councillor Florrick and Wyll is kinda pissed about that. But he is definitely going to prioritize saving his father. When he found out about this, he started running to the west with Shart and Astarion to catch up with Florrick while Karlach continued the search for survivors. But they were alerted by a roguish tiefling to the presence of the githyanki by the Mountain Pass junction. On Astarion's advice, Wyll reluctantly turned back to the burning inn to regroup with Karlach (who, in the meantime, had found a single survivor mourning the death of his wife, mentioning something about a missing dowry). While Wyll noticed Lae'zel speaking with the dragonrider gith, he wisely surmised that she would not be too willing to help them get past the gith terrorists, and so turned the other way. He also straight up just does not like Lae'zel, and is unlikely to team up with her despite their shared affliction and her potential usefulness and obvious earnestness.
 
 ## Lorne Lorgan
 
