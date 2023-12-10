@@ -1,5 +1,7 @@
 (work in progress, no this list is not exhaustive, in fact most of the things i would include here are not yet here, and if it's oddly limited that's only because i just started adding to it)
 
+TODO: make this into a real wiki static site
+
 ## My Characters
 
 - TODO: A script/tool/something to compile character info from game and export as structured data which can then be converted to a Markdown table
