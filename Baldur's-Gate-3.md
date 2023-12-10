@@ -48,7 +48,7 @@ And, actually, while he feels kinda lukewarm and a little distrustful of Jaheria
 
 Xar is kind of a space cadet sometimes. His favorite expression of amazement is "RHIZOMATIC!" which he only picked up, weirdly enough, after spending a lot of time in the Grotto.
 
-## Wyll Ravenguard
+## Wyll Ravenguard [In Progress, Honour Mode]
 
 Who the hell is this guy?
 
