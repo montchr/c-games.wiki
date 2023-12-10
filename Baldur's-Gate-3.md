@@ -4,6 +4,15 @@ TKTKTK
 
 Windows is barely usable and I cannot type or run scripts efficiently on this platform currently, so this will need to be compiled elsewhere. Probably something like using `jq` to process some combination of BG3MM manifests and NexusMods download info (apparently they have an API but I would not be surprised if it's garbage).
 
+## Mods to Evaluate
+
+These mods look interesting, but don't currently make sense in any of my current playthroughs. That's likely because they affect character creation only, or they add spells/items/armour.
+
+Again, because typing on Windows is extremely error-prone for me (I usually type in Emacs on Linux or macOS), I am only going to paste links. Nice formatting can come later.
+
+- https://www.nexusmods.com/baldursgate3/mods/4928
+- https://www.nexusmods.com/baldursgate3/mods/4895
+
 ## Modder Resources
 
 I have never created a mod, but if I were to create a mod, I might want to use some of these resources discovered prior.
@@ -33,3 +42,11 @@ I have never created a mod, but if I were to create a mod, I might want to use s
 
 [guide-astralsprout-custom-dyes]: https://docs.google.com/document/d/1iR-q2sTqxLuk3xXG8W6dbk3QeqQw_jdGkI1WAu45OoU/edit
 [p4-custom-dyes-template]: https://www.nexusmods.com/baldursgate3/mods/1280
+
+## Favourite Modders
+
+Modders that seem trustworthy, reliable, visionary, ubiquitous, or any combination thereof.
+
+(work in progress, no this list is not exhaustive, in fact most of the modders i would include here are not yet here, and if it's oddly limited that's only because i just started adding to it)
+
+- https://www.nexusmods.com/baldursgate3/users/22675619
