@@ -1,3 +1,5 @@
+(work in progress, no this list is not exhaustive, in fact most of the things i would include here are not yet here, and if it's oddly limited that's only because i just started adding to it)
+
 ## Favorite Mods
 
 TKTKTK
@@ -47,6 +49,6 @@ I have never created a mod, but if I were to create a mod, I might want to use s
 
 Modders that seem trustworthy, reliable, visionary, ubiquitous, or any combination thereof.
 
-(work in progress, no this list is not exhaustive, in fact most of the modders i would include here are not yet here, and if it's oddly limited that's only because i just started adding to it)
+TKTKTK
 
 - https://www.nexusmods.com/baldursgate3/users/22675619
