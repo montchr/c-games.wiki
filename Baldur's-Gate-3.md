@@ -4,9 +4,24 @@
 
 - TODO: A script/tool/something to compile character info from game and export as structured data which can then be converted to a Markdown table
 
-I always tend to gravitate towards a boring True Neutral -- even with Xar, who should be pretty evil  --
+I always tend to gravitate towards a boring True Neutral -- even with Xar, who should be pretty evil.
+
+### Taer / Taere
+
+Half-elf, Bard (College of Swords)
+
+Taere changed their name from Taer after falling madly in love with Karlach. The "e" stands for "Excellent!"
+
+Definitely a bit of a trickster. Although they downplay it, Taere is also kind of a killer. Not a Dark Urge, and they don't even really _like_ killing, but it just kinda... happens. Oops! There goes another...
+
+Responsible for the deaths of both Jaheria (indirectly, at Moonrise, accepted with a shrug) and Minsc (directly, struck the killing blow, but regrets it endlessly). Taere also killed Minthara without so much as a word between them.
+
+Still roaming Avernus with Karlach to this day. Became a chain-smoker of those fine cigars Karlach carries around (K has an endless supply, smoking is mandatory in Avernus and provided as a complimentary supply regardless of standing).
 
 ### Xar Kriacnor
+
+**Status:** In Progress
+**Playtime:** ~256 hours
 
 The Dark Urge, Lolth-Sworn Drow, Sorcerer (and, temporarily also a Level 2 Paladin multiclass because he was so inspired by Minthara).
 
