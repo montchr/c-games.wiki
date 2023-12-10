@@ -1,4 +1,4 @@
-## Modding Resources
+## Modder Resources
 
 I have never created a mod, but if I were to create a mod, I might want to use some of these resources discovered prior.
 
