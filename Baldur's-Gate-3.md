@@ -18,7 +18,13 @@ Think Hannibal Lector as portrayed by Mads Mikkelsen. TODO: side-by-side face co
 
 Name is from combining first/last names from a list of drow names.
 
+He was in a brief relationship with Lae'zel. She was head over heels for him. He didn't really care, but played along... until Minthara unexpectedly re-appeared at Moonrise Towers.
+
 Minthara thinks he raided the grove with her, but that's only because of a weird bug haunting my playthrough. In reality, he chickened out after telling her where to find the grove, fleeing into the Underdark and getting high on a bunch of mycellia. Headcanon says Minthara is misremembering events because of her brainwashing, but Xar just goes along with it in order to impress her because he is, yes, a total asshole sociopath. But so is Minthara, in a different (more honest) way, and that's why he actually genuinely adores her. Adoration is an unfamilar feeling to Xar due to his... background. His relationship with Minthara is surprising to him especially because she is the first person he would try his hardest to keep safe from The Dark Urge. Also, she would probably kill him easily if he tried anything.
+
+Xar voluntarily leaned real hard into killing Isobel without hesitation. And somehow Jaheria never found out. He appreciates his companions for keeping things hush hush.
+
+Xar is kind of a space cadet sometimes. His favorite expression of amazement is "RHIZOMATIC!" which he only picked up, weirdly enough, after spending a lot of time in the Grotto.
 
 ## Wyll Ravenguard
 
